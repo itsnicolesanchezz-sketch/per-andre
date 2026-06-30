@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Per te 🖤</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Handlee&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    overflow:hidden;
+
+    background:linear-gradient(135deg,#ffffff,#dff1ff);
+    font-family:'Quicksand',sans-serif;
+    position:relative;
+}
+
+/* Cuoricini sullo sfondo */
+
+.hearts{
+    position:absolute;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+}
+
+.hearts span{
+    position:absolute;
+    bottom:-50px;
+    font-size:22px;
+    color:rgba(0,0,0,0.15);
+    animation:floatUp linear infinite;
+}
+
+.hearts span:nth-child(1){
+    left:10%;
+    animation-duration:7s;
+}
+
+.hearts span:nth-child(2){
+    left:25%;
+    animation-duration:9s;
+}
+
+.hearts span:nth-child(3){
+    left:45%;
+    animation-duration:8s;
+}
+
+.hearts span:nth-child(4){
+    left:65%;
+    animation-duration:10s;
+}
+
+.hearts span:nth-child(5){
+    left:85%;
+    animation-duration:7.5s;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(0);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+/* Contenuto */
+
+.container{
+    max-width:700px;
+    padding:35px;
+    position:relative;
+    z-index:10;
+}
+
+h1{
+    font-family:'Handlee',cursive;
+    color:#6b8cff;
+    font-size:2.8rem;
+    margin-bottom:20px;
+
+    animation:glow 3s infinite;
+}
+
+@keyframes glow{
+    0%,100%{
+        text-shadow:0 0 5px rgba(107,140,255,.3);
+    }
+
+    50%{
+        text-shadow:0 0 15px rgba(107,140,255,.6);
+    }
+}
+
+p{
+    color:#333;
+    line-height:1.8;
+    font-size:1.05rem;
+}
+
+.small{
+    font-size:.95rem;
+    color:#4b5c7a;
+    font-style:italic;
+}
+
+/* Cuore pulsante */
+
+.heart{
+    margin-top:30px;
+    position:relative;
+    display:inline-block;
+    font-size:70px;
+
+    animation:pulse 1.2s infinite;
+}
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.15);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+.heart span{
+    position:absolute;
+    top:52%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    font-size:14px;
+    font-weight:bold;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts">
+    <span>🖤</span>
+    <span>🖤</span>
+    <span>🖤</span>
+    <span>🖤</span>
+    <span>🖤</span>
+</div>
+
+<div class="container">
+
+    <h1>eii ciao, 🖤</h1>
+
+    <p>
+        volevo scriverti ma non sapevo cosa dire e siccome per distrarmi
+        stavo cercando di imparare a creare pagine web e ho scoperto che è
+        piuttosto facile, ho pensato di farne una solo per ricordarti che mi
+        piaci davvero tanto e che non vedo l'ora di rivederti 🖤
+    </p>
+
+    <p class="small">
+        (tranquillo, da quanto ho capito quando pubblichi una pagina nessuno può
+        vederla subito perché prima Google deve trovarla e ci mette un po'
+        ahahahah, poi la elimino)
+    </p>
+
+    <p>
+        ti voglio bene 🖤🖤
+    </p>
+
+  <div class="heart">🖤</div>
+</div>
+
+</body>
+</html>
